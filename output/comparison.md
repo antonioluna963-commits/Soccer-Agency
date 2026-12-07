@@ -1,12 +1,12 @@
-# Independent campaign comparison
+# Single-agent and multi-agent campaign comparison
 
 ## Evaluation approach
 
-Both campaigns were scored against the same six criteria on a 1–10 scale. Scores assess the quality of the campaign as written, including whether its claims are appropriately supported, whether the material can guide action, and whether the intended audience can understand and use it. A higher score reflects stronger evidence in the draft, not proof of real-world performance.
+This comparison scores the single-agent baseline in `baseline/single-agent-campaign.md` and the final multi-agent campaign in `output/pickup-fc-campaign-final.md` using the same six criteria as the original comparison. Each criterion receives a score from 1 to 10. Scores assess the documents as written: factual care, originality, clarity, audience fit, coverage, and usefulness for planning. They do not measure real campaign outcomes.
 
 ## Scores
 
-| Criterion | Baseline campaign | Revised campaign |
+| Criterion | Single-agent baseline | Final multi-agent campaign |
 |---|---:|---:|
 | Accuracy | 9 | 9 |
 | Creativity | 7 | 7 |
@@ -18,36 +18,32 @@ Both campaigns were scored against the same six criteria on a 1–10 scale. Scor
 
 ## Score explanations
 
-### Baseline campaign
+### Single-agent baseline
 
-- **Accuracy — 9/10:** It avoids claiming that a specific game, venue, schedule, or affiliation is confirmed, and directs people to check each listing. That is careful and credible. It could be more explicit about what details a listing should contain before promotion.
-- **Creativity — 7/10:** “Monrovia, meet at the pitch” is a concise local slogan, and the posts vary their appeal across finding a game, organizing one, and welcoming newcomers. The copy is serviceable but uses familiar soccer-community language rather than a distinctive creative concept.
-- **Clarity — 8/10:** The goal, calls to action, posts, and weekly schedule are easy to follow. Some posts offer several actions or qualifications in one message, and there is no campaign link placeholder or explicit fallback if no suitable game exists.
-- **Target audience relevance — 8/10:** It addresses players, newcomers, returners, organizers, and community connectors, with a welcoming all-levels tone qualified by game listings. It does not say how to handle youth outreach or distinguish likely needs such as cost, intensity, and age range.
-- **Completeness — 8/10:** It includes a goal, audience, strategy, slogan, three posts, a seven-day plan, and basic tracking measures. It provides less operational guidance for seeding initial listings, confirming field access, gaining permission for outreach, or deciding what each listing needs to say.
-- **Practicality — 8/10:** The schedule and suggested channels are reasonably actionable, and tracking visits, creations, joins, and shares is useful. It could be more concrete about setup, channel attribution, and what to do if there are no games to promote.
+- **Accuracy — 9/10:** It avoids claiming that a specific game, venue, schedule, or affiliation is confirmed and tells players to check listings. It provides fewer operational checks for confirming listings and local permissions.
+- **Creativity — 7/10:** “Monrovia, meet at the pitch” is concise and local, and the posts have different purposes. The concept uses familiar soccer-community language rather than a distinctive campaign idea.
+- **Clarity — 8/10:** The goal, strategy, posts, and seven-day schedule are understandable. The posts have calls to action, but the campaign does not define a link placeholder or explain what to do if no suitable game exists.
+- **Target audience relevance — 8/10:** It includes local players, newcomers, returners, organizers, and community connectors. It does not clearly separate the needs of solo players or provide as much age, cost, level, and intensity guidance.
+- **Completeness — 8/10:** It includes an audience, strategy, slogan, three posts, schedule, and basic tracking. It gives less direction on seeding initial games, listing details, venue access, outreach permissions, and youth safeguards.
+- **Practicality — 8/10:** The channel ideas and weekly schedule are usable. Setup, channel attribution, and a fallback for an empty listings page need more detail.
 
-### Revised campaign
+### Final multi-agent campaign
 
-- **Accuracy — 9/10:** It treats audience segments as hypotheses, avoids implying available games or official City support, and makes venue access, listing details, consent, and age safeguards explicit. These qualifications improve reliability. The draft still proposes local outreach and a possible Recreation Park reference that require verification before use, which it clearly states.
-- **Creativity — 7/10:** The posts use approachable hooks and a more conversational tone, including the group-chat opening and invitation to bring a friend. The campaign is stronger in execution than in originality; it does not rely on an unusually memorable creative idea.
-- **Clarity — 9/10:** Each post has a focused audience and next step, with a visible link placeholder. The schedule pairs actions with practical checks, and the campaign explains what to do if there are no suitable listings. The operational detail adds length, but is organized into clear sections.
-- **Target audience relevance — 9/10:** It speaks to players without regular teams, informal organizers, returning players, and families/older teens, while addressing practical decision points such as level, cost, timing, and location. It also appropriately limits youth-directed outreach. These are plausible segments, not demonstrated local demand, a limitation the campaign acknowledges.
-- **Completeness — 10/10:** It covers initial game supply, listing requirements, messaging, outreach permissions, images and consent, channel tracking, audience safeguards, a full weekly schedule, and a publication checklist. It also provides a fallback for the case where no games are listed.
-- **Practicality — 9/10:** It gives implementable steps and checks, including organizer seeding, link setup, group permissions, location verification, and tallying sign-ups and attendance. The extra operational steps require more coordination and staff time than the baseline, and some actions depend on a working link, willing organizers, and local permissions.
+- **Accuracy — 9/10:** It treats the audience as a hypothesis, avoids invented game availability or City endorsement, and makes field access, listings, consent, and youth policy checks explicit. It still depends on those real-world details being verified before launch.
+- **Creativity — 7/10:** It has welcoming, conversational hooks, including a direct invitation to solo players. The idea is clear and usable but not substantially more original than the baseline.
+- **Clarity — 9/10:** The posts target different groups and include next steps. The campaign explains that channel tracking variants lead to the same landing page and gives daily checks, though the operational detail makes it longer.
+- **Target audience relevance — 9/10:** It addresses solo adults, informal organizers, new or returning players, and older teens or families with appropriate safeguards. Post 1 now speaks directly to a solo player without a group. These are still untested audience hypotheses.
+- **Completeness — 10/10:** It covers the requested components and adds game-seeding steps, listing requirements, permission checks, consent, youth policy verification, channel attribution, a no-listings fallback, and repeat-attendance follow-up.
+- **Practicality — 9/10:** It gives specific steps for organizers, links, outreach, and measurement. It requires more preparation and depends on a working landing page, confirmed game details, permissions, and platform age policies.
 
-## Strengths and weaknesses
+## Results and interpretation
 
-The **baseline** is concise and immediately readable. It supplies a coherent campaign package and keeps its claims cautious. Its main weakness is that it assumes a relatively smooth path from promotion to available games: it gives little direction for building initial supply, handling an empty listings page, checking venue access, or approaching teen and family audiences safely.
+The final multi-agent campaign scores **53/60**, compared with **48/60** for the single-agent baseline. Its five-point advantage comes mainly from more complete operations, clearer audience-specific messages, and stronger implementation guidance. Both campaigns score equally for accuracy and creativity in this assessment.
 
-The **revised campaign** is more operationally complete. It plans for the possibility of having no games, tells organizers what information to provide, sets conditions for venue and group outreach, and uses more careful measures for learning from a small first-week sample. Its main weakness is the additional complexity: the checklist-heavy copy may take longer to prepare and coordinate, and several prerequisites must be met before promotion can begin. Its creative concept is not substantially more distinctive than the baseline’s.
+The final campaign retained the earlier revised campaign's scores under the same rubric. The additional Antigravity-driven changes improved the fit of Post 1 for solo players and clarified tracking, follow-up measurement, and age-policy checks, but did not change the overall ratings assigned to those categories. This is a qualitative judgment of two documents, not a controlled experiment.
 
-## Time and effort
+## Workflow observations and limitations
 
-The multi-agent revised approach entails additional time and effort to gather and reconcile research, review the draft, and add operational safeguards and tracking detail. Implementation also asks for more preparation: contacting organizers, checking listing completeness and access, setting up tagged links or a source question, and securing permissions or image consent. Those steps can improve readiness and learning, but they require people and time. The baseline would be faster to launch, especially for a small team, though its simpler plan leaves more operational questions for the team to resolve during execution. This comparison evaluates the resulting documents; it does not establish the actual hours spent producing either one.
+Codex and Antigravity were used in Herdr. The agents were manually activated in separate sessions; they communicated their work through shared task files and Markdown deliverables. The handoffs were file-based, not fully automated. The multi-agent process added research, review, and revision steps and took more coordination than producing the baseline. The project files do not establish actual production hours.
 
-## Judgment
-
-The revised campaign is better **on the evidence in these documents**, scoring 53/60 against the baseline’s 48/60. Its advantage comes mainly from completeness and audience-specific practical guidance, not from a more original slogan or proven effectiveness. The baseline remains a credible, lower-effort option when brevity and speed matter and the team already knows how it will secure listings and manage outreach.
-
-This is a single comparison of two written campaigns. Neither campaign has been tested with actual customers, so the scores do not show which would generate more sign-ups, games, or attendance in Monrovia. Customer response and first-week results could change the judgment.
+Neither campaign has been tested with local players. The scores cannot show which version will produce more sign-ups, games, or attendance. Local audience fit, channel performance, and operational assumptions can only be evaluated after launch and measurement.

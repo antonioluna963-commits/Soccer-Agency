@@ -1,7 +1,7 @@
 # Campaign task: Pickup FC Monrovia launch
 
 **Assigned agent:** Writer  
-**Status:** done (revised campaign accepted by Reviewer)
+**Status:** in progress (Antigravity follow-up polish requested; prior revision remains approved)
 
 ## Request
 
@@ -48,3 +48,7 @@ The coordinator will add the review feedback file path here if revision is reque
 **Final approved output:** `output/pickup-fc-campaign-revised.md`  
 **Final review:** `output/campaign-final-review.md`  
 **Status:** done. Reviewer approved the revision; no further changes were requested.
+
+## Antigravity follow-up
+
+Antigravity independently approved `output/pickup-fc-campaign-revised.md` and listed four non-blocking pre-launch clarifications in `output/antigravity-review.md`. The Coordinator has opened `tasks/writer-antigravity-revision-task.md` for a separate Writer revision. Preserve both existing campaign versions. This task remains in progress until the new revision is saved and the follow-up review is complete.
